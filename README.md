@@ -27,22 +27,24 @@ The portfolio emphasizes the ability to:
 
 ## Current homepage structure
 
-1. PhD-oriented computational-engineering introduction
+1. Computational-engineering introduction and Upwork profile
 2. Summary card with current research, programming, and HPC background
 3. Evidence strip for numerical methods, scientific software, validation, and HPC
 4. Featured work-in-progress lid-driven cavity comparison project
 5. Six selected completed project case studies
-6. Engineering and research experience
-7. Education and verified credentials
-8. Technical skills and simulation tools
-9. Contact, downloadable CV, LinkedIn, GitHub, and ORCID
+6. Engineering services and Upwork contact
+7. Engineering and research experience
+8. Education and verified credentials
+9. Technical skills and simulation tools
+10. Contact, downloadable public CV, LinkedIn, GitHub, Upwork, and ORCID
 
 ## Project status language
 
 The website distinguishes between:
 
 - **work in progress:** the multi-language lid-driven cavity comparison
-- **completed projects:** the individual MATLAB, C++, LBM, TSP, Rust, and JuPedSim studies
+- **solver development study:** the individual C++ cavity project
+- **completed baseline implementations:** MATLAB, LBM, TSP, Rust, and JuPedSim studies
 
 This matches the status used in the GitHub profile and repository READMEs.
 
@@ -50,7 +52,7 @@ This matches the status used in the GitHub profile and repository READMEs.
 
 ```text
 index.html          homepage and recruiter-facing summary
-cv.html             embedded preview and download page for the current PDF CV
+cv.html             printable public CV and download link
 style.css           responsive website styling
 script.js           project-page navigation behavior
 projects/           individual project case studies
@@ -123,6 +125,7 @@ When a project changes:
 - Email: `a.akandil@outlook.com`
 - GitHub: `Kandil2001`
 - Portfolio: `kandil2001.github.io`
+- Upwork: https://www.upwork.com/freelancers/~01cf949a9edebb7564
 - ORCID: `0009-0007-2724-4565`
 
 ## Author
