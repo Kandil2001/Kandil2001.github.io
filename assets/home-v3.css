@@ -2,7 +2,7 @@
 .home-editorial.portfolio-home{--bg:#f4f7f8;--panel:#fff;--panel-soft:#edf4f5;--text:#142c3d;--muted:#435c6c;--subtle:#526a77;--line:#d5e0e4;--accent:#087569;--accent-2:#116d75;--radius:12px;background:var(--bg);color:var(--text);line-height:1.55}
 .home-editorial.portfolio-home main{width:100%}
 .home-editorial main>section{width:min(1180px,calc(100% - 3rem));margin-inline:auto;padding:3.5rem 0;scroll-margin-top:95px}
-.home-editorial .site-header{--text:#eff8fc;--muted:#d0dce5;--accent:#76ddce;--accent-2:#9de8db;--line:#385062;background:#10293b;box-shadow:0 2px 8px #0e2c3b12}
+.home-editorial .site-header{--text:#eff8fc;--muted:#d0dce5;--accent:#76ddce;--accent-2:#9de8db;--line:#385062;background:#10293b;color:var(--text);box-shadow:0 2px 8px #0e2c3b12}
 .home-editorial.portfolio-home .nav{width:min(1180px,calc(100% - 3rem));min-height:66px;flex-wrap:nowrap}
 .home-editorial .brand{white-space:nowrap;letter-spacing:-.03em;font-size:1.07rem}
 .home-editorial .links a{font-size:.86rem}
