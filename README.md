@@ -131,3 +131,7 @@ When a project changes:
 ## Author
 
 Ahmed Kandil — [LinkedIn](https://www.linkedin.com/in/ahmed-kandil03/) · [GitHub](https://github.com/Kandil2001) · [ORCID](https://orcid.org/0009-0007-2724-4565)
+
+## Homepage refresh
+
+The public homepage uses `assets/home-v3.css` for the editorial layout, public benchmark figures and links to the separate freelance portfolio. `projects/pipe-flow-reference.html` is a standalone analytical reference calculator with explicit laminar-flow assumptions and CSV export. The original CV PDF and existing freelance portfolio are unchanged.

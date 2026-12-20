@@ -131,6 +131,46 @@
   "cv.print": "Imprimer / enregistrer en PDF",
   "cv.public": "CV public · décembre 2026"
 });
+  Object.assign(translations.de, {
+  "home.nav.leadership": "Engagement",
+  "home.freelance": "Freelance-Portfolio",
+  "home.figure.label": "Aus dem öffentlichen Solver-Benchmark",
+  "home.figure.caption": "MATLAB-Deckelströmung · Vergleich mit Referenzwerten von Ghia et al. Der Vergleich allein weist keine Konvergenz nach.",
+  "home.stat.mpi": "Python-MPI-Beschleunigung, 16 Prozesse · feste Schrittzahl",
+  "home.stat.tsp": "Mediane TSP-Beschleunigung, 24 MPI-Prozesse · 30 Läufe insgesamt",
+  "home.stat.matlab": "MATLAB-Fälle innerhalb ausgewählter Ghia-Fehlergrenzen; alle erreichten das Iterationslimit",
+  "home.demo.label": "Interaktives Ingenieurbeispiel",
+  "home.demo.title": "Referenzrechner für laminare Rohrströmung",
+  "home.demo.text": "Reynolds-Zahl, Druckverlust und analytisches Geschwindigkeitsprofil erkunden. Transparente Referenzrechnung mit CSV-Export, kein Kundenprojekt und keine CFD-Simulation.",
+  "home.demo.cta": "Rechner öffnen (Englisch)",
+  "home.leadership.title": "Ingenieurleitung und Jurytätigkeit",
+  "home.leadership.swiss": "Design-Juror",
+  "home.leadership.poland": "Juror für Kosten und Fertigung",
+  "home.leadership.chief": "Chefingenieur und Leiter Aerodynamik",
+  "home.leadership.chiefText": "Koordination eines Teams von etwa 60 Mitgliedern und Leitung eines siebenköpfigen Aerodynamikteams.",
+  "home.leadership.green": "Erfahrung in einem deutschen Formula-Student-Team.",
+  "home.motion": "Animation der Evakuierung in der Fallstudie verfügbar."
+});
+  Object.assign(translations.fr, {
+  "home.nav.leadership": "Engagement",
+  "home.freelance": "Portfolio freelance",
+  "home.figure.label": "Issu du benchmark public du solveur",
+  "home.figure.caption": "Cavité entraînée sous MATLAB · comparaison aux valeurs de référence de Ghia et al. La comparaison seule ne démontre pas la convergence.",
+  "home.stat.mpi": "Accélération Python MPI, 16 processus · benchmark à pas fixes",
+  "home.stat.tsp": "Accélération médiane TSP, 24 processus MPI · 30 exécutions au total",
+  "home.stat.matlab": "Cas MATLAB respectant les seuils d’erreur Ghia choisis ; tous ont atteint la limite d’itérations",
+  "home.demo.label": "Exemple interactif d’ingénierie",
+  "home.demo.title": "Calculateur de référence pour l’écoulement laminaire en conduite",
+  "home.demo.text": "Explorez le nombre de Reynolds, la perte de charge et le profil analytique de vitesse. Calcul de référence transparent avec export CSV, ni mission client ni simulation CFD.",
+  "home.demo.cta": "Ouvrir le calculateur (anglais)",
+  "home.leadership.title": "Leadership technique et jury",
+  "home.leadership.swiss": "Juge de conception",
+  "home.leadership.poland": "Juge des coûts et de la fabrication",
+  "home.leadership.chief": "Ingénieur en chef et responsable aérodynamique",
+  "home.leadership.chiefText": "Coordination d’une équipe d’environ 60 membres et direction d’une équipe aérodynamique de sept personnes.",
+  "home.leadership.green": "Expérience au sein d’une équipe Formula Student en Allemagne.",
+  "home.motion": "Animation d’évacuation disponible dans l’étude de cas."
+});
   const description = document.querySelector('meta[name="description"]');
   translations.en.pageTitle = document.title;
   translations.en.pageDescription = description ? description.content : "";

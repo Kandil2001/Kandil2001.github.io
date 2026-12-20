@@ -17,8 +17,9 @@
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css?v=20261219">
   <link rel="stylesheet" href="assets/language.css?v=1">
+  <link rel="stylesheet" href="assets/home-v3.css?v=20261220">
 </head>
-<body class="portfolio-home">
+<body class="portfolio-home home-editorial">
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
   <header class="site-header">
@@ -29,7 +30,7 @@
           <a href="#projects" data-i18n="nav.projects">Projects</a><a href="#services" data-i18n="nav.services">Services</a>
           <a href="#experience" data-i18n="nav.experience">Experience</a>
           <a href="#education" data-i18n="nav.education">Education</a>
-          <a href="#skills" data-i18n="nav.skills">Skills</a>
+          <a href="#leadership" data-i18n="home.nav.leadership">Leadership</a>
           <a href="cv.html" data-i18n="nav.cv">CV</a>
           <a href="#contact" data-i18n="nav.contact">Contact</a><a href="https://www.upwork.com/freelancers/~01cf949a9edebb7564" target="_blank" rel="noopener noreferrer" class="nav-upwork" data-i18n="nav.upwork">Upwork</a>
         </div>
@@ -39,7 +40,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero" aria-labelledby="hero-title"><div class="hero-inner">
       <div class="hero-main">
         <p class="eyebrow" data-i18n="hero.eyebrow">COMPUTATIONAL ENGINEER · SCIENTIFIC COMPUTING RESEARCHER</p>
         <h1 id="hero-title">Ahmed Kandil</h1>
@@ -47,29 +48,23 @@
         <p class="hero-text" data-i18n="hero.text">I turn physical models into reproducible computational workflows. M.Sc. candidate at the University of Wuppertal, with research experience at Fraunhofer FFB, RWTH Aachen and the University of Wuppertal, and industrial CFD experience.</p>
         <div class="actions">
           <a class="button primary" href="#projects" data-i18n="actions.projects">View projects</a>
-          <a class="button upwork-button" href="https://www.upwork.com/freelancers/~01cf949a9edebb7564" target="_blank" rel="noopener noreferrer" data-i18n="actions.upwork">View Upwork profile</a>
           <a class="button" href="cv.html" data-i18n="actions.viewCv">View CV</a>
-          <a class="text-link" href="#services" data-i18n="actions.services">Engineering services</a>
+          <a class="button" href="upwork/" data-i18n="home.freelance">Freelance portfolio</a>
+        </div><div class="hero-social"><a href="https://github.com/Kandil2001" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/ahmed-kandil03/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.upwork.com/freelancers/~01cf949a9edebb7564" target="_blank" rel="noopener noreferrer">Upwork</a>
         </div>
       </div>
 
-      <aside class="summary-card" aria-label="Profile summary">
-        <h2 data-i18n="summary.title">At a glance</h2>
-        <div class="summary-list">
-          <div><span data-i18n="summary.researchLabel">Research experience</span><strong>Fraunhofer FFB · RWTH Aachen · University of Wuppertal</strong></div>
-          <div><span data-i18n="summary.focusLabel">Focus</span><strong data-i18n="summary.focus">CFD · numerical methods · validation · HPC</strong></div>
-          <div><span data-i18n="summary.programmingLabel">Programming</span><strong>C++ · Python · C · MATLAB · Rust · Java macros</strong></div>
-          <div><span data-i18n="summary.parallelLabel">Parallel computing</span><strong>MPI · OpenMP · CUDA · SLURM · Linux</strong></div>
-          <div><span data-i18n="summary.languagesLabel">Languages</span><strong data-i18n="summary.languages">English C1 · German B2 · Arabic native</strong></div>
-        </div>
-      </aside>
-    </section>
+      <figure class="hero-figure">
+      <div class="figure-header"><span data-i18n="home.figure.label">From the public solver benchmark</span><strong>Re = 100 · N = 64</strong></div>
+      <img src="https://raw.githubusercontent.com/Kandil2001/LidCavity_MATLAB/main/assets/figures/case_029_N64_Re100_central_RBGS_vectorized_ghia_u.png" alt="MATLAB cavity centerline velocity compared with the Ghia benchmark" width="640" height="480" decoding="async">
+      <figcaption data-i18n="home.figure.caption">MATLAB lid-driven cavity · comparison with Ghia et al. reference values. A reference comparison, not proof of convergence.</figcaption>
+      <a href="projects/lid-cavity.html" data-i18n="projects.caseStudy">Read case study</a>
+      </figure></div></section>
 
-    <section class="proof-strip" aria-label="Portfolio strengths">
-      <article><strong data-i18n="proof.physicsTitle">Physics and numerics</strong><span data-i18n="proof.physicsText">Governing equations, discretization, boundary conditions, and solver logic.</span></article>
-      <article><strong data-i18n="proof.softwareTitle">Scientific software</strong><span data-i18n="proof.softwareText">Reproducible code, structured outputs, automation, and version-controlled workflows.</span></article>
-      <article><strong data-i18n="proof.validationTitle">Validation mindset</strong><span data-i18n="proof.validationText">Analytical checks, benchmark data, experiments, data-quality checks, and limitations.</span></article>
-      <article><strong data-i18n="proof.hpcTitle">HPC workflows</strong><span data-i18n="proof.hpcText">Serial baselines, MPI, OpenMP, CUDA prototypes, SLURM studies, and performance comparison.</span></article>
+    <section class="proof-strip" aria-label="Selected benchmark evidence">
+      <article><strong>6.20×</strong><span data-i18n="home.stat.mpi">Python MPI speedup, 16 ranks · fixed-step cavity benchmark</span></article>
+      <article><strong>10.83×</strong><span data-i18n="home.stat.tsp">Median TSP speedup, 24 MPI processes · 30 total runs</span></article>
+      <article><strong>44 / 72</strong><span data-i18n="home.stat.matlab">MATLAB cases within selected Ghia error thresholds; all reached the iteration cap</span></article>
     </section>
 
     <section id="projects" class="section" aria-labelledby="projects-title">
@@ -94,15 +89,16 @@
       <div class="benchmark-preview"><div class="benchmark-stats"><div><strong>2.346×</strong><span>C · OpenMP · 4 threads</span></div><div><strong>2.348×</strong><span>C++ · OpenMP · 4 threads</span></div><div><strong>6.202×</strong><span>Python · MPI · 16 ranks</span></div><div><strong>3.003×</strong><span>Python · hybrid · 4 × 2</span></div></div><p class="small" data-i18n="feature.metrics">Selected archived fixed-step benchmark: N = 128, Re = 400, three repetitions per configuration. Speedup versus each implementation's own one-core baseline.</p></div>
       <div class="project-grid project-grid-six">
         <article class="card visual-card"><div class="project-thumb"><img src="https://raw.githubusercontent.com/Kandil2001/LBM_Poiseuille_D2Q9_CPP/main/results/velocity_profile.png" alt="Analytical and numerical Poiseuille velocity profile" loading="lazy" decoding="async"></div><p class="project-label" data-i18n="projects.lbm.label">Completed · C++ · LBM</p><h3>D2Q9 Poiseuille Solver</h3><p data-i18n="projects.lbm.text">D2Q9 BGK channel-flow solver with body-force driving, bounce-back walls, and periodic streamwise treatment.</p><p class="proof" data-i18n="projects.lbm.proof">Analytical velocity-profile verification · GitHub Actions</p><a href="projects/lbm-poiseuille.html" data-i18n="projects.caseStudy">Read case study</a></article>
-        <article class="card"><p class="project-label" data-i18n="projects.tsp.label">Completed · corrected repeated benchmark · C · MPI</p><h3>Distributed TSP Solver</h3><p data-i18n="projects.tsp.text">Distributed-memory parallel tempering with TSPLIB-compatible EUC_2D weights and repeated fixed-seed strong-scaling.</p><p class="proof" data-i18n="projects.tsp.proof">30 runs · Berlin52 optimum 7542 in every run · median 10.83× at 24 MPI processes</p><a href="projects/distributed-tsp.html" data-i18n="projects.caseStudy">Read case study</a></article>
+        <article class="card visual-card"><div class="project-thumb"><img src="https://raw.githubusercontent.com/Kandil2001/Distributed-TSP-Solver/main/figures/scaling_speedup.png" alt="Distributed TSP solver strong scaling speedup chart" loading="lazy" decoding="async"></div><p class="project-label" data-i18n="projects.tsp.label">Completed · corrected repeated benchmark · C · MPI</p><h3>Distributed TSP Solver</h3><p data-i18n="projects.tsp.text">Distributed-memory parallel tempering with TSPLIB-compatible EUC_2D weights and repeated fixed-seed strong-scaling.</p><p class="proof" data-i18n="projects.tsp.proof">30 runs · Berlin52 optimum 7542 in every run · median 10.83× at 24 MPI processes</p><a href="projects/distributed-tsp.html" data-i18n="projects.caseStudy">Read case study</a></article>
         <article class="card visual-card"><div class="project-thumb"><img src="https://raw.githubusercontent.com/Kandil2001/LidCavity_CPP/main/assets/figures/re1000_streamlines.svg" alt="C++ cavity streamline field" loading="lazy" decoding="async"></div><p class="project-label" data-i18n="projects.cpp.label">Solver development study · C++17 · CFD</p><h3>Lid-Cavity C++ Solver</h3><p data-i18n="projects.cpp.text">Finite-difference pressure-correction solver with structured grids, convergence diagnostics, and centerline comparison against benchmark data.</p><p class="proof">N = 32/64/128 · Re = 100/400/1000</p><a href="projects/lid-cavity-cpp.html" data-i18n="projects.caseStudy">Read case study</a></article>
-        <article class="card visual-card"><div class="project-thumb"><img src="https://raw.githubusercontent.com/Kandil2001/LidCavity_MATLAB/main/assets/figures/case_029_N64_Re100_central_RBGS_vectorized_speed.png" alt="MATLAB cavity velocity magnitude" loading="lazy" decoding="async"></div><p class="project-label" data-i18n="projects.matlab.label">Completed · MATLAB · CFD</p><h3>Lid-Cavity MATLAB Solver</h3><p data-i18n="projects.matlab.text">Reference MATLAB implementation with loop and vectorized predictors, automated parameter studies, and documented convergence limitations.</p><p class="proof" data-i18n="projects.matlab.proof">72 configured cases · 44 within selected Ghia limits</p><a href="projects/lid-cavity.html" data-i18n="projects.caseStudy">Read case study</a></article>
-        <article class="card"><p class="project-label" data-i18n="projects.jps.label">Completed · Python · Pedestrian dynamics</p><h3>JuPedSim Evacuation Analysis</h3><p data-i18n="projects.jps.text">Pedestrian-flow and evacuation workflow with building geometry, exit assignment, trajectories, and scenario comparison.</p><p class="proof" data-i18n="projects.jps.proof">WKT geometry · SQLite trajectories · post-processing</p><a href="projects/pedestrian-simulation.html" data-i18n="projects.caseStudy">Read case study</a></article>
+        <article class="card visual-card"><div class="project-thumb"><img src="https://raw.githubusercontent.com/Kandil2001/LidCavity_MATLAB/main/assets/figures/case_029_N64_Re100_central_RBGS_vectorized_ghia_u.png" alt="MATLAB cavity centerline velocity benchmark comparison" loading="lazy" decoding="async"></div><p class="project-label" data-i18n="projects.matlab.label">Completed · MATLAB · CFD</p><h3>Lid-Cavity MATLAB Solver</h3><p data-i18n="projects.matlab.text">Reference MATLAB implementation with loop and vectorized predictors, automated parameter studies, and documented convergence limitations.</p><p class="proof" data-i18n="projects.matlab.proof">72 configured cases · 44 within selected Ghia limits</p><a href="projects/lid-cavity.html" data-i18n="projects.caseStudy">Read case study</a></article>
+        <article class="card visual-card"><div class="project-thumb jps-thumb"><img src="https://raw.githubusercontent.com/Kandil2001/Jupedsim-Evacuation-Analysis/main/figures/heatmap.gif" alt="Animated pedestrian evacuation heatmap" loading="lazy" decoding="async"><span class="reduced-motion-text" data-i18n="home.motion">Pedestrian evacuation animation available in the case study.</span></div><p class="project-label" data-i18n="projects.jps.label">Completed · Python · Pedestrian dynamics</p><h3>JuPedSim Evacuation Analysis</h3><p data-i18n="projects.jps.text">Pedestrian-flow and evacuation workflow with building geometry, exit assignment, trajectories, and scenario comparison.</p><p class="proof" data-i18n="projects.jps.proof">WKT geometry · SQLite trajectories · post-processing</p><a href="projects/pedestrian-simulation.html" data-i18n="projects.caseStudy">Read case study</a></article>
         <article class="card visual-card"><div class="project-thumb"><img src="https://raw.githubusercontent.com/Kandil2001/Rust-FVM-Heat-Conduction/main/results/temperature.svg" alt="Rust finite-volume temperature field" loading="lazy" decoding="async"></div><p class="project-label" data-i18n="projects.rust.label">Completed · v1.0.0 · Rust · FVM</p><h3>Rust FVM Heat Conduction</h3><p data-i18n="projects.rust.text">Dependency-free two-dimensional steady heat-conduction solver using a cell-centered finite-volume formulation and Gauss-Seidel iteration.</p><p class="proof" data-i18n="projects.rust.proof">80 × 80 control volumes · convergence monitoring · CSV/SVG output · CI</p><a href="projects/rust-fvm-heat-conduction.html" data-i18n="projects.caseStudy">Read case study</a></article>
       </div>
+      <article class="reference-callout"><div><p class="eyebrow" data-i18n="home.demo.label">Interactive engineering example</p><h3 data-i18n="home.demo.title">Laminar pipe-flow reference calculator</h3><p data-i18n="home.demo.text">Explore Reynolds number, pressure drop and the analytical velocity profile. A transparent reference calculation with CSV export, not a client project or a CFD simulation.</p></div><a class="button primary" href="projects/pipe-flow-reference.html" data-i18n="home.demo.cta">Try the calculator (English)</a></article>
     </section>
 
-    <section id="services" class="section services-section" aria-labelledby="services-title"><div class="section-heading"><h2 id="services-title" data-i18n="services.title">Engineering services</h2><p data-i18n="services.intro">Independent engineering and programming support. Agree on the problem, assumptions, acceptance criteria and deliverables before work begins.</p></div><div class="services-grid"><article><h3 data-i18n="services.cfd.title">CFD &amp; thermal simulation</h3><p data-i18n="services.cfd.text">OpenFOAM, ANSYS Fluent and STAR-CCM+: flow and thermal modeling, mesh checks, boundary conditions and interpretable plots.</p></article><article><h3 data-i18n="services.code.title">Scientific software</h3><p data-i18n="services.code.text">Python, C/C++, MATLAB and Rust: numerical solvers, reproducible scripts, documentation, tests and structured results.</p></article><article><h3 data-i18n="services.data.title">Automation &amp; HPC</h3><p data-i18n="services.data.text">Post-processing, parameter sweeps, benchmark design, MPI/OpenMP workflows and performance diagnostics.</p></article></div><div class="service-contact"><a class="button upwork-button" href="https://www.upwork.com/freelancers/~01cf949a9edebb7564" target="_blank" rel="noopener noreferrer" data-i18n="services.cta">Discuss a project on Upwork</a><p class="small" data-i18n="services.note">Engagements are subject to availability, confidentiality and applicable permissions.</p></div></section>
+    <section id="services" class="section services-section" aria-labelledby="services-title"><div class="section-heading"><h2 id="services-title" data-i18n="services.title">Engineering services</h2><p data-i18n="services.intro">Independent engineering and programming support. Agree on the problem, assumptions, acceptance criteria and deliverables before work begins.</p></div><div class="services-grid"><article><h3 data-i18n="services.cfd.title">CFD &amp; thermal simulation</h3><p data-i18n="services.cfd.text">OpenFOAM, ANSYS Fluent and STAR-CCM+: flow and thermal modeling, mesh checks, boundary conditions and interpretable plots.</p></article><article><h3 data-i18n="services.code.title">Scientific software</h3><p data-i18n="services.code.text">Python, C/C++, MATLAB and Rust: numerical solvers, reproducible scripts, documentation, tests and structured results.</p></article><article><h3 data-i18n="services.data.title">Automation &amp; HPC</h3><p data-i18n="services.data.text">Post-processing, parameter sweeps, benchmark design, MPI/OpenMP workflows and performance diagnostics.</p></article></div><div class="service-contact"><a class="button primary" href="upwork/" data-i18n="home.freelance">Freelance portfolio</a><a class="button upwork-button" href="https://www.upwork.com/freelancers/~01cf949a9edebb7564" target="_blank" rel="noopener noreferrer" data-i18n="services.cta">Discuss a project on Upwork</a><p class="small" data-i18n="services.note">Engagements are subject to availability, confidentiality and applicable permissions.</p></div></section>
     <section id="experience" class="section" aria-labelledby="experience-title">
       <div class="section-heading"><p class="eyebrow" data-i18n="experience.eyebrow">Research and professional experience</p><h2 id="experience-title" data-i18n="experience.title">Engineering, research, and validation</h2></div>
       <div class="experience-list"><article><span data-i18n="dates.presentSep2026">09/2026 – present</span><h3 data-i18n="experience.rwth.title">Research Assistant</h3><p class="organization">RWTH Aachen · DWI</p><p data-i18n="experience.rwth.text">Research support in computational engineering and scientific computing. Project details are not public.</p></article>
@@ -113,6 +109,15 @@
       </div>
     </section>
 
+    <section id="leadership" class="section" aria-labelledby="leadership-title">
+      <div class="section-heading"><p class="eyebrow">Formula Student</p><h2 id="leadership-title" data-i18n="home.leadership.title">Engineering leadership &amp; judging</h2></div>
+      <div class="leadership-grid">
+        <article><span>2025 · 2026</span><h3 data-i18n="home.leadership.swiss">Design Judge</h3><p class="organization">Formula Student Switzerland</p></article>
+        <article><span>2025</span><h3 data-i18n="home.leadership.poland">Cost &amp; Manufacturing Judge</h3><p class="organization">Formula Student Poland</p></article>
+        <article><span>2022 – 2023</span><h3 data-i18n="home.leadership.chief">Chief Engineer &amp; Head of Aerodynamics</h3><p class="organization">Mansoura Motorsport</p><p data-i18n="home.leadership.chiefText">Coordinated an engineering team of approximately 60 members and led a seven-person aerodynamics team.</p></article>
+        <article><span>2023 – 2024</span><h3>Green Lion Racing</h3><p data-i18n="home.leadership.green">Formula Student team experience in Germany.</p></article>
+      </div>
+    </section>
     <section id="education" class="section" aria-labelledby="education-title">
       <div class="section-heading"><p class="eyebrow" data-i18n="education.eyebrow">Education and credentials</p><h2 id="education-title" data-i18n="education.title">Academic background</h2></div>
       <div class="education-grid">
@@ -132,16 +137,16 @@
         <article><h3 data-i18n="skills.data.title">Data and computer vision</h3><p data-i18n="skills.data.text">NumPy, pandas, OpenCV, automated post-processing, data-quality checks, and quantitative comparison</p></article>
         <article><h3 data-i18n="skills.numerics.title">Numerical methods</h3><p data-i18n="skills.numerics.text">Finite-volume methods, finite differences, pressure correction, Lattice Boltzmann methods, convergence analysis, mesh refinement, and validation</p></article>
       </div>
-      <div class="skill-cloud" aria-label="Skill keywords"><span>CFD</span><span data-i18n="skills.heat">Heat transfer</span><span data-i18n="skills.mass">Mass transfer</span><span data-i18n="skills.humidity">Humidity transport</span><span>Finite Volume Method</span><span>Finite Differences</span><span>Lattice Boltzmann Method</span><span data-i18n="skills.validation">Validation</span><span>C++</span><span>Python</span><span>C</span><span>MATLAB</span><span>Rust</span><span>MPI</span><span>OpenMP</span><span>CUDA</span><span>SLURM</span><span>STAR-CCM+</span><span>ANSYS Fluent</span><span>OpenFOAM</span><span>FDS</span><span>OpenCV</span></div>
+      
     </section>
 
     <section id="contact" class="section final-cta" aria-labelledby="contact-title">
       <div class="final-copy"><p class="eyebrow" data-i18n="contact.eyebrow">Contact</p><h2 id="contact-title" data-i18n="contact.title">Let's discuss engineering and research</h2><p data-i18n="contact.text">For technical collaboration, professional inquiries or freelance engineering projects, reach out by email or through my Upwork profile.</p></div>
-      <div class="final-panel"><div class="final-links"><a class="button primary" href="mailto:a.akandil@outlook.com" data-i18n="contact.email">Email</a><a class="button upwork-button" href="https://www.upwork.com/freelancers/~01cf949a9edebb7564" target="_blank" rel="noopener noreferrer" data-i18n="actions.upwork">View Upwork profile</a><a class="button" href="cv.html" data-i18n="actions.viewCv">View CV</a><a class="button" href="https://www.linkedin.com/in/ahmed-kandil03/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="button" href="https://github.com/Kandil2001" target="_blank" rel="noopener noreferrer">GitHub</a></div><p class="small-contact">Wuppertal, Germany · <a href="https://orcid.org/0009-0007-2724-4565" target="_blank" rel="me noopener noreferrer">ORCID</a></p></div>
+      <div class="final-panel"><div class="final-links"><a class="button" href="upwork/" data-i18n="home.freelance">Freelance portfolio</a><a class="button primary" href="mailto:a.akandil@outlook.com" data-i18n="contact.email">Email</a><a class="button upwork-button" href="https://www.upwork.com/freelancers/~01cf949a9edebb7564" target="_blank" rel="noopener noreferrer" data-i18n="actions.upwork">View Upwork profile</a><a class="button" href="cv.html" data-i18n="actions.viewCv">View CV</a><a class="button" href="https://www.linkedin.com/in/ahmed-kandil03/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="button" href="https://github.com/Kandil2001" target="_blank" rel="noopener noreferrer">GitHub</a></div><p class="small-contact">Wuppertal, Germany · <a href="https://orcid.org/0009-0007-2724-4565" target="_blank" rel="me noopener noreferrer">ORCID</a></p></div>
     </section>
   </main>
 
   <footer data-i18n="footer">© 2026 Ahmed Kandil · Built with GitHub Pages</footer>
-  <script src="assets/language.js?v=20261219" defer></script>
+  <script src="assets/language.js?v=20261220" defer></script>
 </body>
 </html>
