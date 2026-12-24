@@ -53,7 +53,7 @@ jobs:
               raise SystemExit("German translations are missing.")
 
           pdf = Path("Ahmed_Kandil_CV.pdf").read_bytes()
-          expected_sha256 = "268df69df28ee059d11b87c8d705f574413222422ffa2668aa734bb4ccd18b0c"
+          expected_sha256 = "a0d7417a3f1b269a0bcc5dabfb0afc70dc9007c91cdc093eeca779ba7512daee"
           actual_sha256 = hashlib.sha256(pdf).hexdigest()
 
           if not pdf.startswith(b"%PDF-"):
