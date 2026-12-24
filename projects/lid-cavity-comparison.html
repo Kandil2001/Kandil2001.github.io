@@ -8,10 +8,18 @@
   <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../style.css?v=20261219">
   <link rel="stylesheet" href="../enhancements.css?v=15">
+
+  <meta property="og:image" content="https://kandil2001.github.io/assets/images/portfolio-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:title" content="Lid-Driven Cavity Solver Comparison | Ahmed Kandil">
+  <meta property="og:url" content="https://kandil2001.github.io/projects/lid-cavity-comparison.html">
+  <meta property="og:description" content="Work-in-progress lid-driven cavity CFD and HPC benchmark case study by Ahmed Kandil.">
+  <link rel="canonical" href="https://kandil2001.github.io/projects/lid-cavity-comparison.html">
+  <link rel="stylesheet" href="../assets/site-v4.css?v=20261224">
 </head>
-<body>
+<body class="portfolio-detail">
 <a class="skip-link" href="#project-content">Skip to content</a>
-<header class="site-header"><nav class="navbar" aria-label="Project navigation"><a class="logo" href="../index.html">Ahmed Kandil</a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="nav-links"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#services">Services</a><a href="../index.html#contact">Contact</a></div></nav></header>
+<header class="site-header"><nav class="navbar" aria-label="Project navigation"><a class="logo" href="../index.html">Ahmed Kandil</a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="nav-links"><a href="../index.html#projects">Projects</a><a href="../index.html#services">Services</a><a href="../index.html#experience">Experience</a><a href="../cv.html">CV</a><a href="../index.html#services">Services</a><a href="../index.html#contact">Contact</a></div></nav></header>
 <main class="project-page" id="project-content">
 <section class="project-hero">
   <p class="section-label">Work in progress · CFD benchmark · solver comparison · HPC</p>
@@ -30,7 +38,8 @@
 <h2>What is complete — and what is not</h2><ul><li>The archived OpenMP package contains 2,160 successful rows and no failed rows.</li><li>Archived MPI and hybrid performance rows include failed or timed-out jobs. All retained successful distributed-memory rows are Python.</li><li>C/C++ MPI and hybrid build wrappers have been repaired and smoke-tested in CI; full performance reruns are still needed.</li><li>Fixed-step completion is distinct from convergence and physical validation. A common convergence-controlled protocol and independent reference checks remain necessary.</li><li>CUDA requires repair and revalidation.</li></ul>
 <h2>Reproducibility</h2><p>The repository includes build and smoke-test commands, raw and selected result archives, SLURM scripts, documented benchmark tracks and regeneration tools.</p><div class="button-row"><a class="button primary" href="https://github.com/Kandil2001/LidCavity_Solver_Comparison">Repository and source data</a><a class="button" href="https://github.com/Kandil2001/LidCavity_Solver_Comparison/tree/main/results/selected">Selected benchmark results</a></div></section>
 </main>
-<footer><p>© 2026 Ahmed Kandil</p></footer>
+<footer><p class="case-language">English case study · <a href="../index.html?lang=de">Deutsch</a> · <a href="../index.html?lang=fr">Français</a></p><p>© 2026 Ahmed Kandil</p></footer>
 <script src="../script.js?v=15"></script>
 </body>
 </html>
+

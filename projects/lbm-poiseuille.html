@@ -8,10 +8,18 @@
   <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="../enhancements.css?v=15">
+
+  <meta property="og:image" content="https://kandil2001.github.io/assets/images/portfolio-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:title" content="D2Q9 LBM Channel Flow | Ahmed Kandil">
+  <meta property="og:url" content="https://kandil2001.github.io/projects/lbm-poiseuille.html">
+  <meta property="og:description" content="Completed D2Q9 lattice Boltzmann channel-flow verification case study by Ahmed Kandil.">
+  <link rel="canonical" href="https://kandil2001.github.io/projects/lbm-poiseuille.html">
+  <link rel="stylesheet" href="../assets/site-v4.css?v=20261224">
 </head>
-<body>
+<body class="portfolio-detail">
 <a class="skip-link" href="#project-content">Skip to content</a>
-<header class="site-header"><nav class="navbar" aria-label="Project navigation"><a class="logo" href="../index.html">Ahmed Kandil</a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="nav-links"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#contact">Contact</a></div></nav></header>
+<header class="site-header"><nav class="navbar" aria-label="Project navigation"><a class="logo" href="../index.html">Ahmed Kandil</a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="nav-links"><a href="../index.html#projects">Projects</a><a href="../index.html#services">Services</a><a href="../index.html#experience">Experience</a><a href="../cv.html">CV</a><a href="../index.html#contact">Contact</a></div></nav></header>
 <main class="project-page" id="project-content">
 <section class="project-hero">
   <p class="section-label">Completed · LBM verification project · C++17</p>
@@ -21,17 +29,18 @@
   <img class="project-image" src="https://raw.githubusercontent.com/Kandil2001/LBM_Poiseuille_D2Q9_CPP/main/results/velocity_profile.png" alt="LBM velocity profile compared with analytical Poiseuille solution">
 </section>
 <section class="section project-content-section">
-  <div class="proof-grid project-metrics"><div class="metric"><strong>D2Q9</strong><span>LBM lattice</span></div><div class="metric"><strong>160 × 50</strong><span>example lattice</span></div><div class="metric"><strong>20,000</strong><span>time steps</span></div><div class="metric"><strong>τ = 0.8</strong><span>relaxation time</span></div></div>
+  <div class="proof-grid project-metrics"><div class="metric"><strong>D2Q9</strong><span>LBM lattice</span></div><div class="metric"><strong>80 × 30</strong><span>archived verification lattice</span></div><div class="metric"><strong>0.0664%</strong><span>relative maximum profile error</span></div><div class="metric"><strong>τ = 0.8</strong><span>relaxation time</span></div></div>
   <h2>Problem</h2><p>Poiseuille flow is a controlled LBM verification case because the expected velocity profile is known analytically. This makes it possible to check the method and boundary treatment before moving to more complex flows.</p>
   <h2>Numerical method</h2><div class="info-list"><div><h3>Lattice</h3><p>D2Q9 Lattice Boltzmann model with a BGK single-relaxation-time collision step.</p></div><div><h3>Boundary conditions</h3><p>Bounce-back treatment at the upper and lower walls with a periodic streamwise direction.</p></div><div><h3>Driving force</h3><p>A small constant body force drives the channel flow and produces the analytical parabolic profile.</p></div></div>
-  <h2>Verification run</h2><p>The included figures use <code>nx = 160</code>, <code>ny = 50</code>, <code>steps = 20000</code>, <code>tau = 0.8</code>, <code>forceX = 1e-6</code>, and <code>saveEvery = 200</code>.</p>
-  <h2>Representative results</h2><div class="result-gallery"><figure><img src="https://raw.githubusercontent.com/Kandil2001/LBM_Poiseuille_D2Q9_CPP/main/results/velocity_profile.png" alt="LBM velocity profile verification"><figcaption>Numerical centerline velocity compared with the analytical profile.</figcaption></figure><figure><img src="https://raw.githubusercontent.com/Kandil2001/LBM_Poiseuille_D2Q9_CPP/main/results/convergence.png" alt="LBM convergence history"><figcaption>Convergence history from the verification run.</figcaption></figure></div>
+  <h2>Archived quantitative verification</h2><p>The archived 80 × 30 lattice run used 12,000 steps, τ = 0.8 and body force 10⁻⁶. Its relative L∞ velocity-profile error was 6.641 × 10⁻⁴ (0.0664%), below the 5% CI regression threshold. This is an analytical verification result for one configuration, not a grid-convergence or experimental validation study. See <a href="https://github.com/Kandil2001/LBM_Poiseuille_D2Q9_CPP/tree/main/results/stromboli_2026-07-20">archived run</a>.</p><h2>Separate representative visualization</h2><p>The included figures use <code>nx = 160</code>, <code>ny = 50</code>, <code>steps = 20000</code>, <code>tau = 0.8</code>, <code>forceX = 1e-6</code>, and <code>saveEvery = 200</code>.</p>
+  <h2>Representative results</h2><div class="result-gallery"><figure><img src="https://raw.githubusercontent.com/Kandil2001/LBM_Poiseuille_D2Q9_CPP/main/results/velocity_profile.png" alt="LBM velocity profile verification"><figcaption>Numerical centerline velocity compared with the analytical profile.</figcaption></figure><figure><img src="https://raw.githubusercontent.com/Kandil2001/LBM_Poiseuille_D2Q9_CPP/main/results/convergence.png" alt="LBM convergence history"><figcaption>Convergence history from the separate 160 × 50 example.</figcaption></figure></div>
   <h2>My contribution</h2><ul><li>Implemented the D2Q9 collide-stream workflow in C++17.</li><li>Added body-force-driven flow, bounce-back walls, and periodic streamwise behavior.</li><li>Exported the centerline profile, velocity field, convergence history, and run metadata.</li><li>Added Python post-processing and GitHub Actions CI.</li><li>Kept the repository compact so the numerical method remains easy to inspect.</li></ul>
   <h2>Completed scope and limitations</h2><p>The completed project uses a single-relaxation-time BGK model and one channel-flow verification case. It does not include an automated grid-convergence study or parallel implementation. Possible follow-up research includes grid refinement, Reynolds-number variation, MRT collision, and OpenMP or MPI acceleration.</p>
   <div class="button-row"><a class="button primary" href="https://github.com/Kandil2001/LBM_Poiseuille_D2Q9_CPP" target="_blank" rel="noopener">Open Repository</a><a class="button" href="../index.html#contact">Contact Me</a></div>
 </section>
 </main>
-<footer><p>© 2026 Ahmed Kandil</p></footer>
+<footer><p class="case-language">English case study · <a href="../index.html?lang=de">Deutsch</a> · <a href="../index.html?lang=fr">Français</a></p><p>© 2026 Ahmed Kandil</p></footer>
 <script src="../script.js?v=15"></script>
 </body>
 </html>
+

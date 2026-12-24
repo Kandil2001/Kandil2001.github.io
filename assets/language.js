@@ -171,6 +171,65 @@
   "home.leadership.green": "Expérience au sein d’une équipe Formula Student en Allemagne.",
   "home.motion": "Animation d’évacuation disponible dans l’étude de cas."
 });
+
+  Object.assign(translations.en, {
+  "hero.headline": "CFD, numerical verification and scientific software.",
+  "hero.text": "Computational engineer and M.Sc. candidate with industrial CFD experience at Vorwerk and GRIND and research experience at RWTH Aachen, Fraunhofer FFB and the University of Wuppertal. I build documented simulations, numerical solvers and reproducible analysis workflows.",
+  "home.stat.lbm": "Relative maximum profile error, archived 80 × 30 LBM reference run",
+  "projects.cpp.label": "Phase 2 verified · C++17 · CFD",
+  "projects.cpp.text": "Staggered MAC-grid projection solver with compatible operators, manufactured Poisson tests and documented convergence checks.",
+  "projects.cpp.proof": "Six selected N = 32 cases · N = 16/32/64 grid sequence · strict canonical convergence",
+  "projects.lbm.proof": "0.0664% relative maximum profile error · archived 80 × 30 run · CI",
+  "services.cfd.text": "Internal flow, thermal management and airflow studies in OpenFOAM, ANSYS Fluent or STAR-CCM+. Deliverables: setup assumptions, mesh checks, plots and engineering report.",
+  "services.code.text": "Numerical solvers and engineering tools in Python, C/C++, MATLAB or Rust. Deliverables: source code, tests, reproducible examples and documentation.",
+  "services.data.text": "Parameter sweeps, post-processing and MPI/OpenMP benchmarking. Deliverables: scripts, CSV results, performance plots and recommendations.",
+  "dates.presentJan2026": "01–05/2026; 09/2026–present",
+  "education.msc.text": "Master’s degree in progress · DAAD STIBET completion scholarship, 2026.",
+  "home.lab.label": "Engineering reference lab",
+  "home.lab.title": "Practical verification examples",
+  "home.lab.text": "Pressure loss, thermal fin modeling, aerodynamic load estimates and solver troubleshooting. Transparent calculations and reference workflows — not client projects.",
+  "home.lab.cta": "Explore examples (English)",
+  "cv.intro": "Computational engineer and M.Sc. candidate specializing in CFD, numerical methods, scientific software and HPC. The downloadable English CV retains the original two-page layout."
+});
+  Object.assign(translations.de, {
+  "hero.headline": "CFD, numerische Verifikation und wissenschaftliche Software.",
+  "hero.text": "Computational Engineer und Masterstudent mit industrieller CFD-Erfahrung bei Vorwerk und GRIND sowie Forschungserfahrung an der RWTH Aachen, bei Fraunhofer FFB und an der Universität Wuppertal. Ich entwickle dokumentierte Simulationen, numerische Löser und reproduzierbare Analyseverfahren.",
+  "home.stat.lbm": "Relativer maximaler Profilfehler, archivierter LBM-Referenzlauf mit 80 × 30 Zellen",
+  "projects.cpp.label": "Phase 2 verifiziert · C++17 · CFD",
+  "projects.cpp.text": "Projektionslöser auf gestaffeltem MAC-Gitter mit kompatiblen Operatoren, Poisson-Tests und dokumentierten Konvergenzprüfungen.",
+  "projects.cpp.proof": "Sechs ausgewählte N = 32 Fälle · Gitterfolge N = 16/32/64 · strikte Konvergenz des Referenzfalls",
+  "projects.lbm.proof": "0,0664 % relativer maximaler Profilfehler · archivierter Lauf 80 × 30 · CI",
+  "services.cfd.text": "Innenströmung, Wärmemanagement und Luftströmung in OpenFOAM, ANSYS Fluent oder STAR-CCM+. Ergebnisse: Modellannahmen, Gitterprüfungen, Diagramme und technischer Bericht.",
+  "services.code.text": "Numerische Löser und Engineering-Tools in Python, C/C++, MATLAB oder Rust. Ergebnisse: Quellcode, Tests, reproduzierbare Beispiele und Dokumentation.",
+  "services.data.text": "Parameterstudien, Nachbearbeitung und MPI/OpenMP-Benchmarks. Ergebnisse: Skripte, CSV-Daten, Leistungsdiagramme und Empfehlungen.",
+  "dates.presentJan2026": "01–05/2026; seit 09/2026",
+  "education.msc.text": "Masterstudium laufend · DAAD-STIBET-Abschlussstipendium, 2026.",
+  "home.lab.label": "Technische Referenzbeispiele",
+  "home.lab.title": "Praxisnahe Verifikationsbeispiele",
+  "home.lab.text": "Druckverlust, Kühlrippenmodell, aerodynamische Kräfte und Löserdiagnose. Transparente Berechnungen und Referenzverfahren, keine Kundenprojekte.",
+  "home.lab.cta": "Beispiele ansehen (Englisch)",
+  "cv.intro": "Computational Engineer und Masterstudent mit Schwerpunkt CFD, numerische Methoden, wissenschaftliche Software und HPC. Der englische PDF-Lebenslauf behält das ursprüngliche zweiseitige Layout bei."
+});
+  Object.assign(translations.fr, {
+  "hero.headline": "CFD, vérification numérique et logiciels scientifiques.",
+  "hero.text": "Ingénieur en calcul scientifique et étudiant en master, avec une expérience industrielle en CFD chez Vorwerk et GRIND et une expérience de recherche à la RWTH Aachen, au Fraunhofer FFB et à l’Université de Wuppertal. Je développe des simulations documentées, des solveurs et des analyses reproductibles.",
+  "home.stat.lbm": "Erreur maximale relative du profil, calcul LBM archivé sur 80 × 30 cellules",
+  "projects.cpp.label": "Phase 2 vérifiée · C++17 · CFD",
+  "projects.cpp.text": "Solveur de projection sur grille MAC décalée, opérateurs compatibles, tests de Poisson et contrôles de convergence documentés.",
+  "projects.cpp.proof": "Six cas N = 32 · séquence N = 16/32/64 · convergence stricte du cas de référence",
+  "projects.lbm.proof": "0,0664 % d’erreur maximale relative du profil · calcul archivé 80 × 30 · CI",
+  "services.cfd.text": "Écoulements internes, gestion thermique et aéraulique avec OpenFOAM, ANSYS Fluent ou STAR-CCM+. Livrables : hypothèses, contrôles du maillage, graphiques et rapport technique.",
+  "services.code.text": "Solveurs numériques et outils d’ingénierie en Python, C/C++, MATLAB ou Rust. Livrables : code source, tests, exemples reproductibles et documentation.",
+  "services.data.text": "Études paramétriques, post-traitement et benchmarks MPI/OpenMP. Livrables : scripts, données CSV, graphiques de performance et recommandations.",
+  "dates.presentJan2026": "01–05/2026 ; depuis 09/2026",
+  "education.msc.text": "Master en cours · bourse de fin d’études DAAD STIBET, 2026.",
+  "home.lab.label": "Laboratoire de références techniques",
+  "home.lab.title": "Exemples pratiques de vérification",
+  "home.lab.text": "Pertes de charge, modèle d’ailette thermique, estimation des forces aérodynamiques et diagnostic de solveurs. Calculs et méthodes transparents, sans projet client.",
+  "home.lab.cta": "Voir les exemples (anglais)",
+  "cv.intro": "Ingénieur en calcul scientifique et étudiant en master, spécialisé en CFD, méthodes numériques, logiciels scientifiques et HPC. Le CV PDF anglais conserve la structure originale sur deux pages."
+});
+
   const description = document.querySelector('meta[name="description"]');
   translations.en.pageTitle = document.title;
   translations.en.pageDescription = description ? description.content : "";
@@ -233,3 +292,4 @@
     });
   });
 })();
+

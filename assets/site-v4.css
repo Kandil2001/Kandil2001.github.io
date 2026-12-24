@@ -1,0 +1,42 @@
+/* Shared portfolio visual language for CV and technical case studies. */
+.portfolio-detail{--bg:#f4f7f8;--bg-deep:#e8eff1;--panel:#fff;--panel-soft:#edf4f5;--text:#142c3d;--muted:#435c6c;--subtle:#526a77;--line:#d5e0e4;--accent:#087569;--accent-2:#116d75;--radius:12px;--shadow:0 3px 12px #163a4910;background:var(--bg);color:var(--text);line-height:1.65}
+.portfolio-detail .site-header{background:#10293b;color:#eff8fc;--text:#eff8fc;--muted:#d0dce5;--accent:#76ddce;--line:#385062;box-shadow:0 2px 8px #0e2c3b12}
+.portfolio-detail .nav,.portfolio-detail .navbar{width:min(1180px,calc(100% - 3rem));min-height:66px}
+.portfolio-detail .project-page,.portfolio-detail .cv-page{width:min(1180px,calc(100% - 3rem))}
+.portfolio-detail .project-hero,.portfolio-detail .cv-intro{margin-top:1.5rem;padding:2.5rem 2.8rem;border-radius:14px;background:linear-gradient(115deg,#10293b,#20515a);color:#f4fbfc;--text:#f4fbfc;--muted:#d1e0e5;--accent:#8be3d3;--accent-2:#9ceadd;--line:#4e717b;border:0}
+.portfolio-detail .project-hero h1,.portfolio-detail .cv-intro h1{font-size:clamp(2.2rem,5vw,3.65rem);letter-spacing:-.045em;line-height:1.1}
+.portfolio-detail .cv-intro{grid-template-columns:1fr}
+.portfolio-detail .project-content-section{max-width:1020px;margin:auto}
+.portfolio-detail .project-content-section h2{font-size:clamp(1.6rem,2.6vw,2.15rem);margin-top:2.5rem}
+.portfolio-detail .metric,.portfolio-detail .info-list>div,.portfolio-detail .result-gallery figure,.portfolio-detail .experience-list article,.portfolio-detail .education-card,.portfolio-detail .skills-grid article,.portfolio-detail .pdf-shell,.portfolio-detail .leadership-grid article{background:white;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:12px}
+.portfolio-detail .metric strong,.portfolio-detail .organization{color:#087569}
+.portfolio-detail .metric strong{font-size:1.5rem;letter-spacing:-.035em}
+.portfolio-detail .button{border-radius:8px;border:1px solid var(--line);color:var(--text);background:transparent}
+.portfolio-detail .button.primary{background:#087569;border-color:#087569;color:white}
+.portfolio-detail .project-hero .button.primary,.portfolio-detail .cv-intro .button.primary{background:#8be3d3;color:#12333d;border-color:#8be3d3}
+.portfolio-detail .project-hero a:not(.button),.portfolio-detail .cv-intro a:not(.button){color:#d9f7f1}
+.portfolio-detail code{color:#1f4a5b;background:#e9f1f3;border-color:#d3e2e7}
+.portfolio-detail table{border-collapse:collapse;width:100%;margin:1.25rem 0;font-size:.94rem;background:white;border:1px solid #d5e0e4}
+.portfolio-detail th,.portfolio-detail td{padding:.75rem;text-align:left;border-bottom:1px solid #d5e0e4;color:#203b4d}
+.portfolio-detail th{background:#e4f0ef;color:#123d44}
+.portfolio-detail .evidence-figure{margin:1.4rem 0;padding:1rem;background:white;border:1px solid var(--line);border-radius:12px}
+.portfolio-detail .evidence-figure img{display:block;width:min(100%,900px);height:auto;margin:auto}
+.portfolio-detail .evidence-figure figcaption{padding:.6rem;color:var(--muted);font-size:.91rem}
+.portfolio-detail .table-scroll{overflow-x:auto}
+.portfolio-detail .leadership-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.portfolio-detail .leadership-grid article{padding:1.25rem;border-left:3px solid #087569}
+.portfolio-detail .leadership-grid span{color:#087569;font-weight:700;font-size:.85rem}
+.portfolio-detail footer{background:#edf2f4;border-top:1px solid #d5e0e4}
+.portfolio-detail .case-language{font-size:.85rem;color:#435c6c}
+.home-editorial .solver-schematic{width:100%;height:100%;min-height:150px;display:flex;flex-direction:column;justify-content:center;align-items:center;background-color:#edf5f5;background-image:linear-gradient(#c5dcde 1px,transparent 1px),linear-gradient(90deg,#c5dcde 1px,transparent 1px);background-size:26px 26px;color:#134b58;font-weight:750}
+.home-editorial .solver-schematic span{font-size:2.5rem;background:#edf5f5;padding:3px 12px}
+.home-editorial .solver-schematic small{font-size:.75rem;background:#edf5f5}
+:focus-visible{outline:3px solid #26a99b;outline-offset:3px}
+@media(max-width:700px){.portfolio-detail .project-page,.portfolio-detail .cv-page,.portfolio-detail .nav,.portfolio-detail .navbar{width:calc(100% - 2rem)}.portfolio-detail .project-hero,.portfolio-detail .cv-intro{padding:1.5rem; margin-top:1rem}.portfolio-detail .leadership-grid{grid-template-columns:1fr}.portfolio-detail table{display:block;max-width:100%;overflow-x:auto}.portfolio-detail .site-header{position:relative}.portfolio-detail .pdf-frame{min-height:440px;height:65vh}.portfolio-detail .menu-toggle{color:white}}
+@media print{.portfolio-detail{background:white;color:black}.portfolio-detail .cv-intro{background:white;color:black;padding:0;margin:0}.portfolio-detail .cv-intro p,.portfolio-detail .cv-intro a:not(.button){color:#222}}
+.portfolio-detail .experience-list h3,.portfolio-detail .skills-grid h3,.portfolio-detail .card h3{color:#142c3d}
+.portfolio-detail .proof,.portfolio-detail .proof strong{color:#244756;background:#edf5f5}
+.portfolio-detail .benchmark-preview{background:white}
+.portfolio-detail .metric{min-width:0}
+.portfolio-detail .project-content-section .button{color:#142c3d}
+.portfolio-detail .project-content-section .button.primary{color:white}

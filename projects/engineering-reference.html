@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Practical reference calculations for pressure loss, thermal fin verification, aerodynamic loads and solver troubleshooting.">
+  <title>Engineering Reference Lab | Ahmed Kandil</title>
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../enhancements.css?v=15">
+
+  <meta property="og:image" content="https://kandil2001.github.io/assets/images/portfolio-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:title" content="Engineering Reference Lab | Ahmed Kandil">
+  <meta property="og:url" content="https://kandil2001.github.io/projects/engineering-reference.html">
+  <meta property="og:description" content="Practical reference calculations for pressure loss, thermal fin verification, aerodynamic loads and solver troubleshooting.">
+  <link rel="canonical" href="https://kandil2001.github.io/projects/engineering-reference.html">
+  <link rel="stylesheet" href="../assets/site-v4.css?v=20261224">
+</head>
+<body class="portfolio-detail">
+<a class="skip-link" href="#project-content">Skip to content</a>
+<header class="site-header"><nav class="navbar" aria-label="Project navigation"><a class="logo" href="../index.html">Ahmed Kandil</a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="nav-links"><a href="../index.html#projects">Projects</a><a href="../index.html#services">Services</a><a href="../index.html#experience">Experience</a><a href="../cv.html">CV</a><a href="../index.html#contact">Contact</a></div></nav></header>
+<main class="project-page" id="project-content">
+<section class="project-hero"><p class="section-label">Engineering reference lab · analytical and numerical examples</p><h1>From engineering questions to checkable results</h1><p class="hero-text">Four practical examples showing how assumptions, models, numerical checks and deliverables fit together. These are self-contained reference examples, not commercial client work or full industrial CFD simulations.</p><div class="button-row"><a class="button primary" href="../upwork/">Freelance portfolio</a><a class="button" href="../index.html#services">Engineering services</a></div></section>
+<section class="section project-content-section"><h2>Internal flow · pressure-loss estimate</h2><p>For water with density 998.2 kg/m³ and dynamic viscosity 1.002 mPa·s, a 2 m straight circular pipe of 10 mm diameter carrying 0.5 L/min has mean velocity 0.106 m/s and Reynolds number 1057. Fully developed laminar Hagen–Poiseuille flow predicts a straight-pipe pressure drop of <strong>68.04 Pa</strong>. A fitting with known loss coefficient K adds KρU²/2; K must come from suitable data, not guesswork. Entrance and fitting effects are not resolved.</p><a class="button" href="pipe-flow-reference.html">Open interactive pipe-flow calculator</a>
+<h2>Thermal management · cooling fin</h2><p>Assume an aluminum straight fin of length 40 mm, width 40 mm, thickness 2 mm, k = 205 W/(m·K), uniform h = 25 W/(m²·K), base 350 K, ambient 300 K and insulated tip. The one-dimensional steady fin equation gives a base heat rate of <strong>3.935 W</strong> and fin efficiency <strong>93.69%</strong>. Central finite differences with a reflected ghost point at the tip reproduce the analytical temperature profile.</p>
+<figure class="evidence-figure"><img src="../assets/images/fin-reference.png" alt="Analytical temperature profile and ten interval finite difference results for a straight cooling fin"><figcaption>Temperature versus distance along the fin; calculated reference, not CFD or experimental data.</figcaption></figure>
+<table><thead><tr><th>Uniform intervals</th><th>Maximum nodal error [K]</th></tr></thead><tbody><tr><td>10</td><td>0.000742</td></tr><tr><td>20</td><td>0.000185</td></tr><tr><td>40</td><td>0.000046</td></tr><tr><td>80</td><td>0.000012</td></tr></tbody></table><p>Refinement reduces the numerical discrepancy. The model assumes constant material properties and convection coefficient, so estimating real cooling-system performance requires thermal boundary conditions and geometry.</p><p><a href="../assets/fin-reference.py">Reproduce the calculation (Python source)</a></p>
+<h2>Aerodynamics · parametric load estimate</h2><p>A drag-coefficient sensitivity calculation uses D = ½ρV²C<sub>D</sub>A. Assume standard illustrative air density 1.225 kg/m³, C<sub>D</sub> = 0.35 and frontal area 0.25 m². Coefficients are assumptions, not results from a vehicle model.</p><table><thead><tr><th>Speed [m/s]</th><th>Estimated drag [N]</th></tr></thead><tbody><tr><td>10</td><td>5.36</td></tr><tr><td>20</td><td>21.44</td></tr><tr><td>30</td><td>48.23</td></tr><tr><td>40</td><td>85.75</td></tr></tbody></table><p>For a real component, verify reference area, flow conditions, force integration and mesh sensitivity; use CFD or experimental data to obtain credible coefficients.</p>
+<h2>Solver troubleshooting · cavity benchmark</h2><p>A completed run is not necessarily converged. The public MATLAB study reports 44 of 72 cases within selected Ghia limits, but all reached the iteration cap. The later staggered C++ Phase 2 work adds a strict canonical convergence criterion and manufactured pressure tests. A useful review checks governing equations, boundary conditions, residual scaling, mass balance, mesh sensitivity and reference comparisons before recommending changes.</p><div class="button-row"><a class="button" href="lid-cavity.html">MATLAB benchmark</a><a class="button" href="lid-cavity-cpp.html">C++ verification</a></div>
+<h2>Typical delivery</h2><p>Model assumptions, solver setup, verification checklist, reproducible source or scripts, interpretable numerical results, plots, and a concise report explaining limitations and next steps.</p><a class="button primary" href="https://www.upwork.com/freelancers/~01cf949a9edebb7564" target="_blank" rel="noopener">Discuss your project on Upwork</a></section>
+</main>
+<footer><p class="case-language">English case study · <a href="../index.html?lang=de">Deutsch</a> · <a href="../index.html?lang=fr">Français</a></p><p>© 2026 Ahmed Kandil</p></footer>
+<script src="../script.js?v=15"></script>
+</body>
+</html>
+

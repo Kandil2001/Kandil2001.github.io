@@ -31,10 +31,10 @@ The portfolio emphasizes the ability to:
 2. Summary card with current research, programming, and HPC background
 3. Evidence strip for numerical methods, scientific software, validation, and HPC
 4. Featured work-in-progress lid-driven cavity comparison project
-5. Six selected completed project case studies
+5. Six selected project case studies and self-contained engineering reference examples
 6. Engineering services and Upwork contact
 7. Engineering and research experience
-8. Education and verified credentials
+8. Education, credentials and Formula Student leadership
 9. Technical skills and simulation tools
 10. Contact, downloadable public CV, LinkedIn, GitHub, Upwork, and ORCID
 
@@ -43,7 +43,7 @@ The portfolio emphasizes the ability to:
 The website distinguishes between:
 
 - **work in progress:** the multi-language lid-driven cavity comparison
-- **solver development study:** the individual C++ cavity project
+- **Phase 2 verified:** the individual staggered MAC-grid C++ cavity project (selected regression set, not a full converged matrix)
 - **completed baseline implementations:** MATLAB, LBM, TSP, Rust, and JuPedSim studies
 
 This matches the status used in the GitHub profile and repository READMEs.
@@ -56,7 +56,8 @@ cv.html             printable public CV and download link
 style.css           responsive website styling
 script.js           project-page navigation behavior
 projects/           individual project case studies
-assets/             images, CV data, icons, and supporting files
+assets/             images, shared case-study styling, translations and reference source
+Ahmed_Kandil_CV.pdf  two-page public résumé, December 2026
 sitemap.xml         public pages exposed to search engines
 robots.txt          crawler access and sitemap reference
 .github/workflows/  static-site validation workflow
@@ -73,6 +74,8 @@ The portfolio includes case studies for:
 - Rust FVM Heat-Conduction Solver
 - Distributed TSP Solver
 - JuPedSim Evacuation Analysis
+- Interactive analytical pipe-flow calculator
+- Engineering Reference Lab (pressure loss, analytical/numerical fin comparison, illustrative aerodynamic loads, solver troubleshooting)
 
 Each case study should remain consistent with the corresponding repository regarding status, methods, results, and limitations.
 
@@ -89,7 +92,7 @@ The workflow is intentionally read-only. It does not create visitor-count commit
 
 ## Technology
 
-The site uses static HTML, CSS, and JavaScript only.
+The site uses static HTML, CSS, and JavaScript; the standalone numerical fin reproduction script uses NumPy. The freelance landing page retains noindex/nofollow and Upwork-only contact.
 
 This keeps it:
 
@@ -135,3 +138,4 @@ Ahmed Kandil — [LinkedIn](https://www.linkedin.com/in/ahmed-kandil03/) · [Git
 ## Homepage refresh
 
 The public homepage uses `assets/home-v3.css` for the editorial layout, public benchmark figures and links to the separate freelance portfolio. `projects/pipe-flow-reference.html` is a standalone analytical reference calculator with explicit laminar-flow assumptions and CSV export. The original CV PDF and existing freelance portfolio are unchanged.
+
