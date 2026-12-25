@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calculate fully developed channel flow, verify it against an exact solution, and quantify the pressure-loss trade-off when the channel height changes.">
+  <title>Rectangular duct flow and pressure loss | Ahmed Kandil</title>
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../enhancements.css?v=15">
+
+  <meta property="og:image" content="https://kandil2001.github.io/assets/images/og-duct.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rectangular water duct velocity and pressure-loss result">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:title" content="Rectangular duct flow and pressure loss | Ahmed Kandil">
+  <meta property="og:url" content="https://kandil2001.github.io/projects/rectangular-duct.html">
+  <meta property="og:description" content="Calculate fully developed channel flow, verify it against an exact solution, and quantify the pressure-loss trade-off when the channel height changes.">
+  <link rel="canonical" href="https://kandil2001.github.io/projects/rectangular-duct.html">
+  <link rel="stylesheet" href="../assets/site-v4.css?v=20261224">
+  <link rel="stylesheet" href="../assets/engineering-v5.css?v=20261225">
+</head>
+<body class="portfolio-detail">
+<a class="skip-link" href="#project-content">Skip to content</a>
+<header class="site-header"><nav class="navbar" aria-label="Project navigation"><a class="logo" href="../index.html">Ahmed Kandil</a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="nav-links"><a href="../index.html#projects">Projects</a><a href="../index.html#services">Services</a><a href="../index.html#experience">Experience</a><a href="../cv.html">CV</a><a href="../index.html#contact">Contact</a></div></nav></header>
+<main class="project-page" id="project-content">
+<section class="project-hero study-hero"><p class="section-label">Internal flow · finite differences · reproducible reference study</p><h1>Rectangular duct flow and pressure loss</h1><p class="hero-text">Calculate fully developed channel flow, verify it against an exact solution, and quantify the pressure-loss trade-off when the channel height changes.</p><div class="button-row"><a class="button primary" href="#results">See numerical results</a><a class="button" href="#reproduce">Reproduce the study</a><a class="button" href="../index.html#applied">All applied studies</a></div></section>
+<section class="section project-content-section study-body"><p class="scope-note"><strong>Scope:</strong> Independent portfolio demonstration with synthetic inputs; not production design, a client project or experimental validation.</p><div class="proof-grid project-metrics"><div class="metric"><strong>95.17 Pa</strong><span>Numerical pressure drop · 20 × 5 mm</span></div><div class="metric"><strong>0.0146%</strong><span>Finest-grid conductance error</span></div><div class="metric"><strong>84.7%</strong><span>Lower analytical Δp at 10 mm height</span></div><div class="metric"><strong>Re 664</strong><span>Hydraulic-diameter Reynolds number</span></div></div>
+<div id="results" class="study-anchor"><h2>Engineering question</h2><p>What pressure loss is needed to deliver 0.5 L/min through a compact rectangular water channel, and how sensitive is it to channel height? Fully developed, incompressible, Newtonian laminar flow in a 2 m straight channel is modeled; no bends or developing-flow inlet are assumed.</p>
+<figure class="evidence-figure study-figure"><img src="../assets/images/duct-field.webp" alt="Computed axial velocity on the 20 by 5 millimeter duct cross-section" width="1139" height="598" decoding="async" loading="lazy"><figcaption>Numerical velocity field · 384 × 96 intervals. No-slip walls give zero velocity on the boundary; peak velocity is 0.148 m/s.</figcaption></figure>
+<h2>Model and assumptions</h2><div class="study-facts"><div><strong>Fluid</strong><span>Water · ρ = 998.2 kg/m³ · μ = 1.002 mPa·s</span></div><div><strong>Geometry</strong><span>20 mm width · 5 mm height · 2 m length</span></div><div><strong>Operating point</strong><span>0.5 L/min volume flow · Re<sub>Dh</sub> = 664</span></div></div><p>For axial velocity u(y,z), the fully developed momentum equation is −μ∇²u = G, where G = −dp/dx is the positive pressure gradient. With u = 0 at all four walls, central finite differences produce a sparse linear system. The computed flow conductance scales G to achieve the specified flow rate. The exact rectangular-duct flow-rate series provides an independent analytical comparison.</p>
+<h2>Verification and design trade-off</h2><figure class="evidence-figure study-figure"><img src="../assets/images/duct-verification.webp" alt="Grid refinement of flow conductance error and pressure loss for three channel heights" width="1454" height="599" decoding="async" loading="lazy"><figcaption>Left: numerical conductance error against the analytical rectangular-duct series. Right: analytical pressure loss at the same flow rate and width.</figcaption></figure>
+<div class="table-scroll"><table><thead><tr><th scope="col">Grid intervals (width × height)</th><th scope="col">Numerical Δp [Pa]</th><th scope="col">Conductance error</th></tr></thead><tbody><tr><td>48 × 12</td><td>96.047</td><td>0.9310%</td></tr><tr><td>96 × 24</td><td>95.375</td><td>0.2337%</td></tr><tr><td>192 × 48</td><td>95.208</td><td>0.0585%</td></tr><tr><td>384 × 96</td><td>95.166</td><td>0.0146%</td></tr></tbody></table></div>
+<p>The finest grid predicts <strong>95.166 Pa</strong>, versus an analytical result of <strong>95.152 Pa</strong>. Doubling the channel height from 5 to 10 mm decreases analytical straight-duct pressure loss from 95.2 to 14.6 Pa at fixed flow — a reduction of 84.7% under these assumptions.</p>
+<h2>Engineering interpretation</h2><p>A small geometry change can have a large hydraulic effect. This calculation can establish a baseline before introducing inlet development, bends, roughness, manifolds or turbulence with a higher-fidelity CFD model. It does not replace measured fitting losses, pump selection, thermal coupling or full-system CFD.</p></div>
+<h2 id="reproduce">Reproduce and inspect the calculation</h2><p>Download the numerical tables or Python source. Install the tested Python dependencies with <code>python -m pip install -r study-requirements.txt</code>, then run <code>python engineering-studies.py --output ./results</code>. The script executes numerical assertions and exports all figures and datasets.</p><div class="study-downloads"><a class="button" href="../assets/study-data/duct-refinement.csv" download>Grid refinement (CSV)</a><a class="button" href="../assets/study-data/duct-height-sweep.csv" download>Geometry sweep (CSV)</a><a class="button" href="../assets/engineering-studies.py" download>Python source</a><a class="button" href="../assets/study-requirements.txt" download>Tested dependencies</a><a class="button" href="../assets/study-data/study-summary.json" download>Run summary (JSON)</a></div>
+<div class="study-next"><a class="button" href="engineering-reference.html">Engineering reference lab</a><a class="button" href="heat-spreader.html">Next: thermal spreader</a><a class="button primary" href="../upwork/">Freelance portfolio</a></div></section>
+</main>
+<footer><p class="case-language">English case study · <a href="../index.html?lang=de">Deutsch</a> · <a href="../index.html?lang=fr">Français</a></p><p>© 2026 Ahmed Kandil</p></footer>
+<script src="../script.js?v=15"></script>
+</body>
+</html>
+

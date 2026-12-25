@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare material and thickness choices for a localized heat source with a verified two-dimensional steady conduction model.">
+  <title>Thermal spreader hotspot analysis | Ahmed Kandil</title>
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../enhancements.css?v=15">
+
+  <meta property="og:image" content="https://kandil2001.github.io/assets/images/og-thermal.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Computed thermal field and hotspot reduction">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:title" content="Thermal spreader hotspot analysis | Ahmed Kandil">
+  <meta property="og:url" content="https://kandil2001.github.io/projects/heat-spreader.html">
+  <meta property="og:description" content="Compare material and thickness choices for a localized heat source with a verified two-dimensional steady conduction model.">
+  <link rel="canonical" href="https://kandil2001.github.io/projects/heat-spreader.html">
+  <link rel="stylesheet" href="../assets/site-v4.css?v=20261224">
+  <link rel="stylesheet" href="../assets/engineering-v5.css?v=20261225">
+</head>
+<body class="portfolio-detail">
+<a class="skip-link" href="#project-content">Skip to content</a>
+<header class="site-header"><nav class="navbar" aria-label="Project navigation"><a class="logo" href="../index.html">Ahmed Kandil</a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="nav-links"><a href="../index.html#projects">Projects</a><a href="../index.html#services">Services</a><a href="../index.html#experience">Experience</a><a href="../cv.html">CV</a><a href="../index.html#contact">Contact</a></div></nav></header>
+<main class="project-page" id="project-content">
+<section class="project-hero study-hero"><p class="section-label">Thermal engineering · finite volume · reproducible reference study</p><h1>Thermal spreader hotspot analysis</h1><p class="hero-text">Compare material and thickness choices for a localized heat source with a verified two-dimensional steady conduction model.</p><div class="button-row"><a class="button primary" href="#results">See numerical results</a><a class="button" href="#reproduce">Reproduce the study</a><a class="button" href="../index.html#applied">All applied studies</a></div></section>
+<section class="section project-content-section study-body"><p class="scope-note"><strong>Scope:</strong> Independent portfolio demonstration with synthetic inputs; not production design, a client project or experimental validation.</p><div class="proof-grid project-metrics"><div class="metric"><strong>63.42 °C</strong><span>Baseline peak · 20 W</span></div><div class="metric"><strong>4.39 K</strong><span>Peak reduction · Al 2 → 4 mm</span></div><div class="metric"><strong>20.000 W</strong><span>Energy input and convection balanced</span></div><div class="metric"><strong>192 × 128</strong><span>Finest baseline cell grid</span></div></div>
+<div id="results" class="study-anchor"><h2>Engineering question</h2><p>How much does a thicker or more conductive metal heat spreader reduce a localized hotspot when its total cooling area and prescribed convection coefficient are held fixed? A 30 × 20 mm source deposits 20 W into a 120 × 80 mm plate. Ambient temperature is 300 K and convection is prescribed on one broad face.</p>
+<figure class="evidence-figure study-figure"><img src="../assets/images/spreader-field.webp" alt="Computed temperature contours of a plate with a central rectangular heat source" width="1137" height="705" decoding="async" loading="lazy"><figcaption>Baseline · 4 mm aluminum, 192 × 128 cells. Dashed rectangle marks the 20 W heat input footprint; the center is the hotspot.</figcaption></figure>
+<h2>Model and assumptions</h2><div class="study-facts"><div><strong>Material</strong><span>Aluminum · k = 205 W/(m·K) · t = 4 mm</span></div><div><strong>Heat input</strong><span>20 W over 30 × 20 mm centrally placed source</span></div><div><strong>Cooling</strong><span>Uniform h = 65 W/(m²·K) on one face · insulated edges</span></div></div><p>The thermally thin, steady two-dimensional model solves −kt∇²T + h(T − T∞) = q″ with a conservative cell-centred finite-volume discretization and insulated perimeter. The source is integrated over the cells it overlaps; the linear system balances in-plane conduction with prescribed convection. This does not solve airflow or conjugate heat transfer.</p>
+<h2>Verification and design trade-off</h2><figure class="evidence-figure study-figure"><img src="../assets/images/spreader-verification.webp" alt="Comparison of heat spreader material and thickness, plus convergence against a manufactured solution" width="1499" height="659" decoding="async" loading="lazy"><figcaption>Left: peak temperature rise above the area mean at identical 20 W, cooling area and h; labels give the peak temperature in °C. Right: manufactured temperature-solution error under grid refinement.</figcaption></figure>
+<div class="table-scroll"><table><thead><tr><th scope="col">Configuration</th><th scope="col">Max cell temperature [°C]</th><th scope="col">Area mean [°C]</th></tr></thead><tbody><tr><td>Aluminum 2 mm</td><td>67.81</td><td>58.90</td></tr><tr><td>Aluminum 4 mm</td><td>63.42</td><td>58.90</td></tr><tr><td>Aluminum 6 mm</td><td>61.93</td><td>58.90</td></tr><tr><td>Copper 4 mm</td><td>61.29</td><td>58.90</td></tr></tbody></table></div>
+<p>The 96 × 64-cell comparison shows that changing 2 mm aluminum to 4 mm lowers the computed peak by <strong>4.39 K</strong>, while the area mean remains fixed by the overall heat balance. At 192 × 128 cells, the baseline peak is 63.42 °C and the input and convective power are both 20.000 W within numerical precision.</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">Baseline grid</th><th scope="col">Maximum cell temperature [K]</th><th scope="col">Input [W]</th><th scope="col">Convection [W]</th></tr></thead><tbody><tr><td>24 × 16</td><td>336.5527</td><td>20.000000</td><td>20.000000</td></tr><tr><td>48 × 32</td><td>336.5683</td><td>20.000000</td><td>20.000000</td></tr><tr><td>96 × 64</td><td>336.5723</td><td>20.000000</td><td>20.000000</td></tr><tr><td>192 × 128</td><td>336.5733</td><td>20.000000</td><td>20.000000</td></tr></tbody></table></div>
+<p>An independent manufactured insulated cosine-temperature solution gives a maximum error of 0.000160 K on 96 × 64 cells, decreasing by approximately four per grid doubling. The uniform-source analytical check agrees to numerical precision.</p>
+<h2>Engineering interpretation</h2><p>Increasing conductivity or thickness spreads heat and lowers the peak, but it does not lower the mean temperature in this prescribed-convection model. The mean is fixed by heat input, surface area and h. A real thermal assembly needs contact resistance, three-dimensional conduction, airflow-dependent convection, geometry constraints and temperature-dependent properties; this model is a useful screening calculation, not a real heat-sink performance guarantee.</p></div>
+<h2 id="reproduce">Reproduce and inspect the calculation</h2><p>Download the numerical tables or Python source. Install the tested Python dependencies with <code>python -m pip install -r study-requirements.txt</code>, then run <code>python engineering-studies.py --output ./results</code>. The script executes numerical assertions and exports all figures and datasets.</p><div class="study-downloads"><a class="button" href="../assets/study-data/spreader-refinement.csv" download>Baseline refinement (CSV)</a><a class="button" href="../assets/study-data/spreader-manufactured.csv" download>Manufactured check (CSV)</a><a class="button" href="../assets/study-data/spreader-options.csv" download>Design comparison (CSV)</a><a class="button" href="../assets/engineering-studies.py" download>Python source</a><a class="button" href="../assets/study-requirements.txt" download>Tested dependencies</a><a class="button" href="../assets/study-data/study-summary.json" download>Run summary (JSON)</a></div>
+<div class="study-next"><a class="button" href="engineering-reference.html">Engineering reference lab</a><a class="button" href="finite-wing.html">Next: aerodynamic load</a><a class="button primary" href="../upwork/">Freelance portfolio</a></div></section>
+</main>
+<footer><p class="case-language">English case study · <a href="../index.html?lang=de">Deutsch</a> · <a href="../index.html?lang=fr">Français</a></p><p>© 2026 Ahmed Kandil</p></footer>
+<script src="../script.js?v=15"></script>
+</body>
+</html>
+

@@ -39,6 +39,10 @@ jobs:
               Path("projects/distributed-tsp.html"),
               Path("projects/pedestrian-simulation.html"),
               Path("projects/rust-fvm-heat-conduction.html"),
+              Path("projects/engineering-reference.html"),
+              Path("projects/rectangular-duct.html"),
+              Path("projects/heat-spreader.html"),
+              Path("projects/finite-wing.html"),
           ]
 
           for page in required_pages:
@@ -128,3 +132,4 @@ jobs:
 
           print(f"Validated {len(list(root.rglob('*.html')))} HTML files successfully.")
           PY
+

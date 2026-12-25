@@ -79,6 +79,22 @@ The portfolio includes case studies for:
 
 Each case study should remain consistent with the corresponding repository regarding status, methods, results, and limitations.
 
+## Reproducible applied engineering demonstrations
+
+The website now includes three original, synthetic-input reference demonstrations:
+- Rectangular duct pressure loss (finite-difference Poisson solve, analytical conductance comparison and channel-height sensitivity).
+- Thin heat spreader (conservative finite-volume conduction/convection, manufactured solution and energy balance, thickness/material comparison).
+- Idealised inverted finite wing (Prandtl lifting-line collocation, elliptical analytical regression, induced drag only).
+
+They are not client, employer, or experimentally validated projects. Reproduce the tables and charts with Python, NumPy, SciPy, Matplotlib and Pillow:
+
+```sh
+python -m pip install -r assets/study-requirements.txt
+python assets/engineering-studies.py --output assets
+```
+
+The script executes verification assertions and produces the WebP figures and CSV/JSON data in assets. The original reference calculator and fin example remain available.
+
 ## Automated site check
 
 The `Static site checks` GitHub Actions workflow validates:

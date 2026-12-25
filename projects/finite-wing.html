@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Estimate downforce, span loading and induced drag for an idealized small-angle inverted wing using a verification-checked reduced-order model.">
+  <title>Finite-wing aerodynamic load analysis | Ahmed Kandil</title>
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../enhancements.css?v=15">
+
+  <meta property="og:image" content="https://kandil2001.github.io/assets/images/og-wing.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Idealised finite-wing span load and downforce">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:title" content="Finite-wing aerodynamic load analysis | Ahmed Kandil">
+  <meta property="og:url" content="https://kandil2001.github.io/projects/finite-wing.html">
+  <meta property="og:description" content="Estimate downforce, span loading and induced drag for an idealized small-angle inverted wing using a verification-checked reduced-order model.">
+  <link rel="canonical" href="https://kandil2001.github.io/projects/finite-wing.html">
+  <link rel="stylesheet" href="../assets/site-v4.css?v=20261224">
+  <link rel="stylesheet" href="../assets/engineering-v5.css?v=20261225">
+</head>
+<body class="portfolio-detail">
+<a class="skip-link" href="#project-content">Skip to content</a>
+<header class="site-header"><nav class="navbar" aria-label="Project navigation"><a class="logo" href="../index.html">Ahmed Kandil</a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="nav-links"><a href="../index.html#projects">Projects</a><a href="../index.html#services">Services</a><a href="../index.html#experience">Experience</a><a href="../cv.html">CV</a><a href="../index.html#contact">Contact</a></div></nav></header>
+<main class="project-page" id="project-content">
+<section class="project-hero study-hero"><p class="section-label">Aerodynamics · lifting-line model · reproducible reference study</p><h1>Finite-wing aerodynamic load analysis</h1><p class="hero-text">Estimate downforce, span loading and induced drag for an idealized small-angle inverted wing using a verification-checked reduced-order model.</p><div class="button-row"><a class="button primary" href="#results">See numerical results</a><a class="button" href="#reproduce">Reproduce the study</a><a class="button" href="../index.html#applied">All applied studies</a></div></section>
+<section class="section project-content-section study-body"><p class="scope-note"><strong>Scope:</strong> Independent portfolio demonstration with synthetic inputs; not production design, a client project or experimental validation.</p><div class="proof-grid project-metrics"><div class="metric"><strong>49.8 N</strong><span>Downforce at 6°</span></div><div class="metric"><strong>1.49 N</strong><span>Induced drag only</span></div><div class="metric"><strong>0.963</strong><span>Calculated span efficiency</span></div><div class="metric"><strong>65</strong><span>Final collocation points</span></div></div>
+<div id="results" class="study-anchor"><h2>Engineering question</h2><p>For an idealized Formula Student–scale inverted rectangular wing, what load distribution, downforce magnitude and induced drag does a reduced-order lifting-line model predict at small incidence? The geometry and operating conditions are generic and synthetic, not a real team's design.</p>
+<figure class="evidence-figure study-figure"><img src="../assets/images/wing-load.webp" alt="Spanwise downward load on rectangular and elliptical planforms at six degrees" width="1139" height="674" decoding="async" loading="lazy"><figcaption>Computed span loading at 6° inverted incidence. The elliptical comparison has equal span and planform area, with the same zero-lift angle and section lift slope.</figcaption></figure>
+<h2>Model and assumptions</h2><div class="study-facts"><div><strong>Geometry</strong><span>1.2 m span · 0.24 m chord · aspect ratio 5</span></div><div><strong>Flow</strong><span>25 m/s · ρ = 1.225 kg/m³</span></div><div><strong>Section model</strong><span>Linear lift slope 2π rad⁻¹ · zero-lift angle 0°</span></div></div><p>Prandtl lifting-line theory represents the spanwise circulation with a sine expansion; collocation accounts for induced incidence. The total lift magnitude and induced drag follow from the Fourier coefficients, with C<sub>L</sub> = πAR A<sub>1</sub> and C<sub>Di</sub> = πAR Σ nA<sub>n</sub>². Dynamic pressure times area converts the coefficients into force magnitudes. The inverted sign convention makes the lift act downward.</p>
+<h2>Load and induced-drag sensitivity</h2><figure class="evidence-figure study-figure"><img src="../assets/images/wing-sweep.webp" alt="Downforce versus small incidence and induced drag versus downforce" width="1469" height="599" decoding="async" loading="lazy"><figcaption>Calculated 2–8° incidence sweep. The right curve shows induced drag only, not total vehicle drag.</figcaption></figure>
+<div class="table-scroll"><table><thead><tr><th scope="col">Inverted incidence</th><th scope="col">Downforce [N]</th><th scope="col">Induced drag [N]</th><th scope="col">Span efficiency</th></tr></thead><tbody><tr><td>2°</td><td>16.60</td><td>0.17</td><td>0.963</td></tr><tr><td>4°</td><td>33.21</td><td>0.66</td><td>0.963</td></tr><tr><td>6°</td><td>49.81</td><td>1.49</td><td>0.963</td></tr><tr><td>8°</td><td>66.41</td><td>2.64</td><td>0.963</td></tr></tbody></table></div>
+<p>At 6°, the 65-point rectangular-wing model gives 49.81 N downward and 1.49 N of induced drag. Numerical refinement from 33 to 65 collocation points changes C<sub>L</sub> by 0.00015%. For the elliptical test case, the numerical C<sub>L</sub> = 0.46998116 agrees with the analytical lifting-line expression 0.46998116 to numerical precision.</p>
+<h2>Engineering interpretation</h2><p>Reduced-order load estimates can screen aspect ratio and incidence selections and teach the induced-drag trade-off before detailed CFD. This model omits profile drag, viscous separation, stall, endplates, multi-element interference, vehicle body, ground effect and wake interactions. It is not a CFD result or validated Formula Student design; these effects require higher-fidelity analysis and testing.</p></div>
+<h2 id="reproduce">Reproduce and inspect the calculation</h2><p>Download the numerical tables or Python source. Install the tested Python dependencies with <code>python -m pip install -r study-requirements.txt</code>, then run <code>python engineering-studies.py --output ./results</code>. The script executes numerical assertions and exports all figures and datasets.</p><div class="study-downloads"><a class="button" href="../assets/study-data/wing-incidence.csv" download>Incidence sweep (CSV)</a><a class="button" href="../assets/study-data/wing-resolution.csv" download>Resolution check (CSV)</a><a class="button" href="../assets/study-data/wing-span-load.csv" download>Spanwise loading (CSV)</a><a class="button" href="../assets/engineering-studies.py" download>Python source</a><a class="button" href="../assets/study-requirements.txt" download>Tested dependencies</a><a class="button" href="../assets/study-data/study-summary.json" download>Run summary (JSON)</a></div>
+<div class="study-next"><a class="button" href="engineering-reference.html">Engineering reference lab</a><a class="button" href="rectangular-duct.html">Next: duct flow</a><a class="button primary" href="../upwork/">Freelance portfolio</a></div></section>
+</main>
+<footer><p class="case-language">English case study · <a href="../index.html?lang=de">Deutsch</a> · <a href="../index.html?lang=fr">Français</a></p><p>© 2026 Ahmed Kandil</p></footer>
+<script src="../script.js?v=15"></script>
+</body>
+</html>
+

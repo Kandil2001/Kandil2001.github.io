@@ -235,6 +235,59 @@
   "cv.intro": "Ingénieur en calcul scientifique et étudiant en master, spécialisé en CFD, méthodes numériques, logiciels scientifiques et HPC. Le CV PDF anglais conserve la structure originale sur deux pages."
 });
 
+  Object.assign(translations.de, {
+  "applied.title": "Anwendungsnahe Engineering-Studien",
+  "applied.intro": "Echte Berechnungen, transparente Annahmen und reproduzierbare Nachweise mit synthetischen Eingaben. Die Beispiele sind keine Kunden- oder vertraulichen Arbeitgeberprojekte.",
+  "applied.duct.label": "Innenströmung",
+  "applied.duct.title": "Druckverlust im Rechteckkanal",
+  "applied.duct.text": "Druckverlust berechnen und Kanalhöhen bei festem Volumenstrom vergleichen.",
+  "applied.duct.proof": "0,0146 % Leitwertabweichung zur analytischen Referenz",
+  "applied.read": "Fallstudie lesen (Englisch)",
+  "applied.thermal.label": "Wärmetechnik",
+  "applied.thermal.title": "Hotspot-Analyse einer Wärmeverteilerplatte",
+  "applied.thermal.text": "Material und Dicke bei gleicher Wärmeleistung und Konvektion vergleichen.",
+  "applied.thermal.proof": "4,39 K niedrigere Spitzentemperatur · 2 auf 4 mm Aluminium",
+  "applied.wing.label": "Aerodynamik",
+  "applied.wing.title": "Lastanalyse eines endlichen Flügels",
+  "applied.wing.text": "Abtrieb und induzierten Widerstand bei kleinen Anstellwinkeln mit Traglinientheorie abschätzen.",
+  "applied.wing.proof": "49,8 N Abtrieb bei 6° · reduziertes Modell",
+  "actions.applied": "Anwendungsstudien",
+  "home.spreader.label": "Berechnetes Temperaturfeld",
+  "home.spreader.caption": "Numerische Finite-Volumen-Referenz einer Wärmeverteilerplatte. 20 W, generische Platte, vorgegebene Konvektion; mit hergestellter Lösung verifiziert.",
+  "service.process.input": "Was Sie bereitstellen",
+  "service.process.inputText": "Geometrie, Solver-Dateien, Materialeigenschaften, Randbedingungen und Zielgrößen – oder eine kurze Problembeschreibung.",
+  "service.process.check": "So wird der Auftrag definiert",
+  "service.process.checkText": "Vor dem Start Referenzfall, Annahmen, Verifikationskriterien, erforderliche Modelltreue und Dateiformate vereinbaren.",
+  "service.process.delivery": "Was Sie erhalten",
+  "service.process.deliveryText": "Nachvollziehbares Modell oder Code, numerische Ergebnisse, Diagramme, Grenzen und ein Bericht passend zum vereinbarten Umfang."
+});
+  Object.assign(translations.fr, {
+  "applied.title": "Études d’ingénierie appliquées",
+  "applied.intro": "Calculs réels, hypothèses transparentes et résultats reproductibles à partir de données synthétiques. Ces démonstrations ne sont ni des projets clients ni des travaux confidentiels d’employeurs.",
+  "applied.duct.label": "Écoulement interne",
+  "applied.duct.title": "Pertes de charge en conduit rectangulaire",
+  "applied.duct.text": "Calculer les pertes de charge et comparer les hauteurs à débit fixé.",
+  "applied.duct.proof": "0,0146 % d’erreur de conductance par rapport à la référence",
+  "applied.read": "Lire l’étude (anglais)",
+  "applied.thermal.label": "Thermique",
+  "applied.thermal.title": "Analyse du point chaud d’un diffuseur thermique",
+  "applied.thermal.text": "Comparer les matériaux et les épaisseurs à apport thermique et convection identiques.",
+  "applied.thermal.proof": "4,39 K de réduction du pic · aluminium 2 à 4 mm",
+  "applied.wing.label": "Aérodynamique",
+  "applied.wing.title": "Analyse des charges d’une aile d’envergure finie",
+  "applied.wing.text": "Estimer l’appui et la traînée induite aux faibles incidences par la théorie de la ligne portante.",
+  "applied.wing.proof": "49,8 N d’appui à 6° · modèle d’ordre réduit",
+  "actions.applied": "Études appliquées",
+  "home.spreader.label": "Champ thermique calculé",
+  "home.spreader.caption": "Référence numérique par volumes finis : 20 W, plaque générique, convection imposée ; vérification par solution manufacturée.",
+  "service.process.input": "Ce que vous fournissez",
+  "service.process.inputText": "Géométrie, fichiers du solveur, propriétés, conditions aux limites et résultats attendus, ou un bref énoncé.",
+  "service.process.check": "Comment le travail est cadré",
+  "service.process.checkText": "Convenir du cas de référence, des hypothèses, des critères de vérification, de la fidélité et des formats avant de commencer.",
+  "service.process.delivery": "Ce que vous recevez",
+  "service.process.deliveryText": "Configuration ou code traçable, résultats numériques, graphiques, limites et rapport adapté au périmètre convenu."
+});
+
   const description = document.querySelector('meta[name="description"]');
   translations.en.pageTitle = document.title;
   translations.en.pageDescription = description ? description.content : "";
